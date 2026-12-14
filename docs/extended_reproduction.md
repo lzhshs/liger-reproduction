@@ -2,7 +2,7 @@
 
 本项目已完成论文第 3.2 节全部七类核心算子的实现、官方对照，以及 Kaggle Tesla T4 上的小型语言模型端到端验证。最终实验数据位于 `results/final_full/`。
 
-论文 v1（2024-10-14）与 v3（2025-01-24）均列出 RMSNorm、LayerNorm、RoPE、SwiGLU、GeGLU、CrossEntropy 和 FusedLinearCrossEntropy。原文及固定版本官方源码保存在 sources/paper_scope。[论文第 3.2 节](https://arxiv.org/html/2410.10989v1#S3.SS2)
+论文 v1（2024-10-14）与 v3（2025-01-24）均列出 RMSNorm、LayerNorm、RoPE、SwiGLU、GeGLU、CrossEntropy 和 FusedLinearCrossEntropy。论文及固定版本官方源码链接见 [参考资料清单](../sources/README.md)。[论文第 3.2 节](https://arxiv.org/html/2410.10989v1#S3.SS2)
 
 **覆盖范围**
 

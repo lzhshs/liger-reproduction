@@ -32,7 +32,7 @@ Kaggle_七算子与模型.ipynb   最终云端入口
 verify_expanded.py          本机数学、分块损失和模型更新检查
 verify_packaging.py         Notebook 结果打包检查
 data/lm_text/               固定文本、分词器和 token 数据
-sources/                    论文、官方源码和相关工作检索记录
+sources/                    参考链接、版本信息和来源说明
 docs/                       实验说明、结果解读和相关工作
 results/final_full/         最终 full 运行结果
 ```
@@ -59,3 +59,7 @@ GPU 依赖见 [requirements-expanded.txt](requirements-expanded.txt)。不要在
 ## 结果范围
 
 最终 full 实验使用 Tesla T4、FP32/FP16、多个输入形状和两个随机初始化的小型 decoder。它验证了七类算子覆盖和缩规模端到端训练。论文原始的多张 A100、7B/8B 模型微调实验需要不同硬件和数据规模，本项目没有声称逐项复现那些数字。当前 full 结果也没有启用 `torch.compile`，因此不应在外部材料中声称包含编译基线。
+
+## 参考资料与工作归属
+
+论文、官方代码、相关项目和数据来源统一列于 [参考资料清单](sources/README.md)。本项目是基于已有方法的课程复现与实验分析；官方对照使用安装的 Liger 0.5.10，查阅用第三方内容副本不包含在当前提交中。
