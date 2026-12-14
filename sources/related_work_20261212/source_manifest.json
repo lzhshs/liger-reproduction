@@ -1,0 +1,104 @@
+[
+  {
+    "file": "triton_autotune.html",
+    "url": "https://triton-lang.org/main/python-api/generated/triton.autotune.html",
+    "sha256": "020741b39c385778dde36ac9852b4dc9371508dcc95d5e91dbfc842fddfd343d",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "triton_autotuner_v3.8.0.py",
+    "url": "https://raw.githubusercontent.com/triton-lang/triton/v3.8.0/python/triton/runtime/autotuner.py",
+    "sha256": "119055c98dfef66a1ae8a72e4bdf44185993ee24902ced5086caa7f9de9cef16",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "liger_utils_v0.5.10.py",
+    "url": "https://raw.githubusercontent.com/linkedin/Liger-Kernel/v0.5.10/src/liger_kernel/ops/utils.py",
+    "sha256": "ba814a42aa3edf83764d640dbd7305cb0a8688e30c5cd1150715688f395401ad",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "liger_autotune_search.json",
+    "url": "https://api.github.com/search/issues?q=repo%3Alinkedin%2FLiger-Kernel%20autotun&per_page=30",
+    "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "liger_autotune_exact.json",
+    "url": "https://api.github.com/search/issues?q=repo%3Alinkedin%2FLiger-Kernel%20autotune&per_page=30",
+    "sha256": "3d7a5a4bb9d73b14e31bd14a082d964cd29450cfb714b522e9cbc30c99b51f0f",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "liger_dyt_autotune_pr1208.json",
+    "url": "https://api.github.com/repos/linkedin/Liger-Kernel/pulls/1208",
+    "sha256": "21dc439c6eead7583a8fb89f8392cbafc0635f7b4c5161d96c8d4972caadfc2a",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "liger_mlp_pr1357.json",
+    "url": "https://api.github.com/repos/linkedin/Liger-Kernel/pulls/1357",
+    "sha256": "84d53c08c0d29348c1e6cd793b1b38ae6c0f54fd03612ebfe0db3510c430d35f",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "flaggems_tree.json",
+    "url": "https://api.github.com/repos/FlagOpen/FlagGems/git/trees/master?recursive=1",
+    "sha256": "377d952075d95c3ea5fae9f23ae12e3b634ee042fb2ea389a874b522d16ab8e0",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "flaggems_readme.md",
+    "url": "https://raw.githubusercontent.com/FlagOpen/FlagGems/master/README.md",
+    "sha256": "85c387d7b6a3442265142eb13db35b04d7409324e294fec258747cbee5062125",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "flaggems_tuning_zh.md",
+    "url": "https://raw.githubusercontent.com/FlagOpen/FlagGems/master/docs/content/zh-cn/usage/tuning.md",
+    "sha256": "93d7bb0cce662d3b67546f6d29c5cf03de1fc35d60c47e0f98f5ad9a624b075e",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "flaggems_rms_norm.py",
+    "url": "https://raw.githubusercontent.com/FlagOpen/FlagGems/master/src/flag_gems/ops/rms_norm.py",
+    "sha256": "e6d14cfae83837ab3fb5ad09824565791ff0eaea59b6b4f3d9378a0cfe987898",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "flaggems_swiglu.py",
+    "url": "https://raw.githubusercontent.com/FlagOpen/FlagGems/master/src/flag_gems/fused/swiglu.py",
+    "sha256": "ed648c3a568b80b2650d92255bd1f0f58be873c7e7d8c7b3c91feeb6c4347cc4",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "tilelang_readme.md",
+    "url": "https://raw.githubusercontent.com/tile-ai/tilelang/main/README.md",
+    "sha256": "0074682e0ff8a26222144afbf7c20e098af4ab805b88528d6d541abe2a76d1aa",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "tilebench_readme.md",
+    "url": "https://raw.githubusercontent.com/Deep-Learning-Profiling-Tools/Tilebench/main/README.md",
+    "sha256": "84170e171af3926e9ec4f78ec865ae563abdbf5d93da6f1bdd17b5c477bed547",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "tilebench_arxiv.html",
+    "url": "https://arxiv.org/abs/2609.29067",
+    "sha256": "0cdca7431f6bbf3cae5e577b28fce055c62458b374729461e04e60398d6f1e08",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "triton_paper_crossref.json",
+    "url": "https://api.crossref.org/works/10.1145/3315508.3329973",
+    "sha256": "812d9b5e9671af9746f424ffd09664d45255b04fddfa30b840dadcc7634be212",
+    "retrieval_date": "2026-12-12"
+  },
+  {
+    "file": "arxiv_related.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=%28all%3Aautotuning%20OR%20all%3A%22auto-tuning%22%29%20AND%20%28all%3ATriton%20OR%20all%3ARMSNorm%20OR%20all%3ASwiGLU%29&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending",
+    "sha256": "bc28595353ddb7be2b26b51f038c0cedf34d4fddb5f36388f4c4636200ec07bf",
+    "retrieval_date": "2026-12-12"
+  }
+]

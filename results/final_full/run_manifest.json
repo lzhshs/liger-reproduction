@@ -1,0 +1,8 @@
+{
+  "suite": "full",
+  "check_only": false,
+  "autotune": true,
+  "include_compile": false,
+  "run_models": true,
+  "status": "passed"
+}

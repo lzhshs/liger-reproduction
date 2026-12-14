@@ -1,0 +1,73 @@
+op,provider,dtype,shape,pattern,component,rtol,atol,reference_kind,criterion,norm_limit,elementwise_passed,normalized_linf,passed,max_abs,mean_abs,relative_l2
+layernorm,pytorch,torch.float32,"(3, 7)",zero,0,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float32,"(3, 7)",zero,1,0.0003,5e-05,FP64_math,elementwise,,True,1.1798815564100782e-07,True,6.103515625e-05,2.2070748465401785e-05,1.1019645869962467e-07
+layernorm,pytorch,torch.float32,"(3, 7)",zero,2,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float32,"(3, 7)",zero,3,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,liger,torch.float32,"(3, 7)",zero,0,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,liger,torch.float32,"(3, 7)",zero,1,0.0003,5e-05,FP64_math,elementwise,,True,2.9497038910251954e-08,True,1.52587890625e-05,4.087175641741071e-06,2.1653453746896266e-08
+layernorm,liger,torch.float32,"(3, 7)",zero,2,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,liger,torch.float32,"(3, 7)",zero,3,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float32,"(3, 7)",zero,0,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float32,"(3, 7)",zero,1,0.0003,5e-05,FP64_math,elementwise,,True,2.9497038910251954e-08,True,1.52587890625e-05,4.087175641741071e-06,2.1653453746896266e-08
+layernorm,triton,torch.float32,"(3, 7)",zero,2,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float32,"(3, 7)",zero,3,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float32,"(2, 3, 129)",random,0,0.0003,5e-05,FP64_math,elementwise,,True,8.401181273296476e-08,True,4.76837158203125e-07,3.404140433907817e-08,5.29783585591615e-08
+layernorm,pytorch,torch.float32,"(2, 3, 129)",random,1,0.0003,5e-05,FP64_math,elementwise,,True,9.902188165736488e-08,True,1.1920928955078125e-07,1.72600755347685e-08,8.29428516473095e-08
+layernorm,pytorch,torch.float32,"(2, 3, 129)",random,2,0.0003,5e-05,FP64_math,elementwise,,True,7.933938222072676e-08,True,2.384185791015625e-07,5.5456108074317604e-08,8.533182593313465e-08
+layernorm,pytorch,torch.float32,"(2, 3, 129)",random,3,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,liger,torch.float32,"(2, 3, 129)",random,0,0.0003,5e-05,FP64_math,elementwise,,True,8.401181273296476e-08,True,4.76837158203125e-07,2.91297005282508e-08,4.8961511175883213e-08
+layernorm,liger,torch.float32,"(2, 3, 129)",random,1,0.0003,5e-05,FP64_math,elementwise,,True,9.902188165736488e-08,True,1.1920928955078125e-07,1.0543031791268393e-08,5.633085358056126e-08
+layernorm,liger,torch.float32,"(2, 3, 129)",random,2,0.0003,5e-05,FP64_math,elementwise,,True,7.933938222072676e-08,True,2.384185791015625e-07,4.5451609952043195e-08,7.437053784361635e-08
+layernorm,liger,torch.float32,"(2, 3, 129)",random,3,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float32,"(2, 3, 129)",random,0,0.0003,5e-05,FP64_math,elementwise,,True,8.401181273296476e-08,True,4.76837158203125e-07,2.91297005282508e-08,4.8961511175883213e-08
+layernorm,triton,torch.float32,"(2, 3, 129)",random,1,0.0003,5e-05,FP64_math,elementwise,,True,9.902188165736488e-08,True,1.1920928955078125e-07,1.2638319574912543e-08,6.459322943974947e-08
+layernorm,triton,torch.float32,"(2, 3, 129)",random,2,0.0003,5e-05,FP64_math,elementwise,,True,7.933938222072676e-08,True,2.384185791015625e-07,4.504731488089229e-08,7.166747382716059e-08
+layernorm,triton,torch.float32,"(2, 3, 129)",random,3,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float32,"(33, 769)",large,0,0.0003,5e-05,FP64_math,elementwise,,True,1.599665733848255e-07,True,1.430511474609375e-06,3.143920756319885e-08,5.49723576865492e-08
+layernorm,pytorch,torch.float32,"(33, 769)",large,1,0.0003,5e-05,FP64_math,elementwise,,True,2.0402629572509823e-07,True,2.7939677238464355e-09,1.6908183466121407e-10,7.97892485113201e-08
+layernorm,pytorch,torch.float32,"(33, 769)",large,2,0.0003,5e-05,FP64_math,elementwise,,True,2.153691750714487e-07,True,1.430511474609375e-06,1.834667625658999e-07,1.228986968837069e-07
+layernorm,pytorch,torch.float32,"(33, 769)",large,3,0.0003,5e-05,FP64_math,elementwise,,True,2.3431801312696374e-07,True,2.86102294921875e-06,2.86102294921875e-06,2.3431801312696374e-07
+layernorm,liger,torch.float32,"(33, 769)",large,0,0.0003,5e-05,FP64_math,elementwise,,True,1.0664438225655034e-07,True,9.5367431640625e-07,2.5237242879175215e-08,4.720383958933439e-08
+layernorm,liger,torch.float32,"(33, 769)",large,1,0.0003,5e-05,FP64_math,elementwise,,True,1.3601753048339883e-07,True,1.862645149230957e-09,9.911972101702666e-11,5.4938394776911284e-08
+layernorm,liger,torch.float32,"(33, 769)",large,2,0.0003,5e-05,FP64_math,elementwise,,True,1.4357945004763248e-07,True,9.5367431640625e-07,1.3207734570934187e-07,8.870544196370672e-08
+layernorm,liger,torch.float32,"(33, 769)",large,3,0.0003,5e-05,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float32,"(33, 769)",large,0,0.0003,5e-05,FP64_math,elementwise,,True,1.0664438225655034e-07,True,9.5367431640625e-07,2.5237242879175215e-08,4.720383958933439e-08
+layernorm,triton,torch.float32,"(33, 769)",large,1,0.0003,5e-05,FP64_math,elementwise,,True,1.3601753048339883e-07,True,1.862645149230957e-09,1.1759987891390968e-10,6.14030818132116e-08
+layernorm,triton,torch.float32,"(33, 769)",large,2,0.0003,5e-05,FP64_math,elementwise,,True,1.4357945004763248e-07,True,9.5367431640625e-07,1.7882816454756554e-07,1.1923735318516744e-07
+layernorm,triton,torch.float32,"(33, 769)",large,3,0.0003,5e-05,FP64_math,elementwise,,True,2.3431801312696374e-07,True,2.86102294921875e-06,2.86102294921875e-06,2.3431801312696374e-07
+layernorm,pytorch,torch.float16,"(3, 7)",zero,0,0.02,0.002,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float16,"(3, 7)",zero,1,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float16,"(3, 7)",zero,2,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float16,"(3, 7)",zero,3,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,liger,torch.float16,"(3, 7)",zero,0,0.02,0.002,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,liger,torch.float16,"(3, 7)",zero,1,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0003620564808110065,True,0.125,0.02232142857142857,0.00022141653804174613
+layernorm,liger,torch.float16,"(3, 7)",zero,2,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,liger,torch.float16,"(3, 7)",zero,3,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float16,"(3, 7)",zero,0,0.02,0.002,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float16,"(3, 7)",zero,1,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float16,"(3, 7)",zero,2,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float16,"(3, 7)",zero,3,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float16,"(2, 3, 129)",random,0,0.02,0.002,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float16,"(2, 3, 129)",random,1,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.00012159533073929961,True,0.0001220703125,1.5771358204134368e-07,1.1408472464197172e-05
+layernorm,pytorch,torch.float16,"(2, 3, 129)",random,2,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float16,"(2, 3, 129)",random,3,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,liger,torch.float16,"(2, 3, 129)",random,0,0.02,0.002,FP64_math,elementwise,,True,0.0006042296072507553,True,0.00390625,3.387145601809795e-05,0.00013363631411541656
+layernorm,liger,torch.float16,"(2, 3, 129)",random,1,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.00048638132295719845,True,0.00048828125,7.612083001346243e-05,0.0004016825450977063
+layernorm,liger,torch.float16,"(2, 3, 129)",random,2,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.00041459369817578774,True,0.0009765625,0.00023105532624000726,0.0003903556033885214
+layernorm,liger,torch.float16,"(2, 3, 129)",random,3,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float16,"(2, 3, 129)",random,0,0.02,0.002,FP64_math,elementwise,,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float16,"(2, 3, 129)",random,1,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float16,"(2, 3, 129)",random,2,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float16,"(2, 3, 129)",random,3,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float16,"(33, 769)",large,0,0.02,0.002,FP64_math,elementwise,,True,0.00012054001928640309,True,0.0009765625,4.3597801801662955e-08,4.767145043178151e-06
+layernorm,pytorch,torch.float16,"(33, 769)",large,1,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.00017289073305670817,True,1.9073486328125e-06,1.1274078690226387e-10,4.00012080497282e-06
+layernorm,pytorch,torch.float16,"(33, 769)",large,2,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,pytorch,torch.float16,"(33, 769)",large,3,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,liger,torch.float16,"(33, 769)",large,0,0.02,0.002,FP64_math,elementwise,,True,0.00048216007714561236,True,0.00390625,1.659437279453767e-05,9.123824256138089e-05
+layernorm,liger,torch.float16,"(33, 769)",large,1,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0006915629322268327,True,7.62939453125e-06,6.725105377039729e-07,0.00042140193196373374
+layernorm,liger,torch.float16,"(33, 769)",large,2,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.000543773790103317,True,0.00390625,0.0007349716206365816,0.0005132060138323981
+layernorm,liger,torch.float16,"(33, 769)",large,3,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float16,"(33, 769)",large,0,0.02,0.002,FP64_math,elementwise,,True,0.00012054001928640309,True,0.0009765625,4.119266501441466e-08,4.739564150135036e-06
+layernorm,triton,torch.float16,"(33, 769)",large,1,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0
+layernorm,triton,torch.float16,"(33, 769)",large,2,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,2.124116367591082e-06,True,1.52587890625e-05,1.984237849479844e-08,2.5269714262778624e-07
+layernorm,triton,torch.float16,"(33, 769)",large,3,0.02,0.002,FP64_math,fp16_affine_gradient_norms,0.001953125,True,0.0,True,0.0,0.0,0.0

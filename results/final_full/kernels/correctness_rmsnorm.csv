@@ -1,0 +1,55 @@
+op,provider,dtype,shape,pattern,component,rtol,atol,reference_kind,criterion,norm_limit,elementwise_passed,normalized_linf,passed,max_abs,mean_abs,relative_l2
+rmsnorm,pytorch,torch.float32,"(3, 7)",zero,0,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float32,"(3, 7)",zero,1,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float32,"(3, 7)",zero,2,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float32,"(3, 7)",zero,0,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float32,"(3, 7)",zero,1,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float32,"(3, 7)",zero,2,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,triton,torch.float32,"(3, 7)",zero,0,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,triton,torch.float32,"(3, 7)",zero,1,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,triton,torch.float32,"(3, 7)",zero,2,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float32,"(2, 3, 129)",random,0,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float32,"(2, 3, 129)",random,1,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float32,"(2, 3, 129)",random,2,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float32,"(2, 3, 129)",random,0,0.0003,5e-05,pytorch,elementwise,,True,7.322391727454723e-08,True,4.76837158203125e-07,2.2707380070435294e-08,6.177931906390777e-08
+rmsnorm,liger,torch.float32,"(2, 3, 129)",random,1,0.0003,5e-05,pytorch,elementwise,,True,1.0941855200302695e-07,True,1.1920928955078125e-07,1.5447299836627004e-08,7.365416578844977e-08
+rmsnorm,liger,torch.float32,"(2, 3, 129)",random,2,0.0003,5e-05,pytorch,elementwise,,True,1.1029972184616145e-07,True,2.384185791015625e-07,6.122182505999425e-08,1.0427261378864165e-07
+rmsnorm,triton,torch.float32,"(2, 3, 129)",random,0,0.0003,5e-05,pytorch,elementwise,,True,7.322391727454723e-08,True,4.76837158203125e-07,2.2707380070435294e-08,6.177931906390777e-08
+rmsnorm,triton,torch.float32,"(2, 3, 129)",random,1,0.0003,5e-05,pytorch,elementwise,,True,1.0941855200302695e-07,True,1.1920928955078125e-07,1.744437159294171e-08,7.877492476237692e-08
+rmsnorm,triton,torch.float32,"(2, 3, 129)",random,2,0.0003,5e-05,pytorch,elementwise,,True,1.2408718707693162e-07,True,2.682209014892578e-07,7.590639960858249e-08,1.1556659357339796e-07
+rmsnorm,pytorch,torch.float32,"(33, 769)",large,0,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float32,"(33, 769)",large,1,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float32,"(33, 769)",large,2,0.0003,5e-05,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float32,"(33, 769)",large,0,0.0003,5e-05,pytorch,elementwise,,True,1.0045444586766071e-07,True,9.5367431640625e-07,8.949417543718297e-09,3.9294469142883865e-08
+rmsnorm,liger,torch.float32,"(33, 769)",large,1,0.0003,5e-05,pytorch,elementwise,,True,1.1724972021285514e-07,True,1.862645149230957e-09,9.782094286230306e-11,5.643488461741446e-08
+rmsnorm,liger,torch.float32,"(33, 769)",large,2,0.0003,5e-05,pytorch,elementwise,,True,1.0755379329860278e-07,True,9.5367431640625e-07,1.0444376961617538e-07,7.94765081058481e-08
+rmsnorm,triton,torch.float32,"(33, 769)",large,0,0.0003,5e-05,pytorch,elementwise,,True,1.0045444586766071e-07,True,9.5367431640625e-07,8.949417543718297e-09,3.9294469142883865e-08
+rmsnorm,triton,torch.float32,"(33, 769)",large,1,0.0003,5e-05,pytorch,elementwise,,True,1.1724972021285514e-07,True,1.862645149230957e-09,1.180525565434332e-10,6.186657956193431e-08
+rmsnorm,triton,torch.float32,"(33, 769)",large,2,0.0003,5e-05,pytorch,elementwise,,True,1.3444224162325347e-07,True,1.1920928955078125e-06,2.1005017859728035e-07,1.3129605606162557e-07
+rmsnorm,pytorch,torch.float16,"(3, 7)",zero,0,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float16,"(3, 7)",zero,1,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float16,"(3, 7)",zero,2,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float16,"(3, 7)",zero,0,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float16,"(3, 7)",zero,1,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float16,"(3, 7)",zero,2,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,triton,torch.float16,"(3, 7)",zero,0,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,triton,torch.float16,"(3, 7)",zero,1,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,triton,torch.float16,"(3, 7)",zero,2,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float16,"(2, 3, 129)",random,0,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float16,"(2, 3, 129)",random,1,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float16,"(2, 3, 129)",random,2,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float16,"(2, 3, 129)",random,0,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float16,"(2, 3, 129)",random,1,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float16,"(2, 3, 129)",random,2,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,triton,torch.float16,"(2, 3, 129)",random,0,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,triton,torch.float16,"(2, 3, 129)",random,1,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,triton,torch.float16,"(2, 3, 129)",random,2,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float16,"(33, 769)",large,0,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float16,"(33, 769)",large,1,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,pytorch,torch.float16,"(33, 769)",large,2,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float16,"(33, 769)",large,0,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,liger,torch.float16,"(33, 769)",large,1,0.02,0.002,pytorch,elementwise,,True,2.000640204865557e-05,True,2.384185791015625e-07,9.395065575188655e-12,4.160195814688383e-07
+rmsnorm,liger,torch.float16,"(33, 769)",large,2,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,triton,torch.float16,"(33, 769)",large,0,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0
+rmsnorm,triton,torch.float16,"(33, 769)",large,1,0.02,0.002,pytorch,elementwise,,True,2.000640204865557e-05,True,2.384185791015625e-07,9.395065575188655e-12,4.160195814688383e-07
+rmsnorm,triton,torch.float16,"(33, 769)",large,2,0.02,0.002,pytorch,elementwise,,True,0.0,True,0.0,0.0,0.0

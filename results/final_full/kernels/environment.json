@@ -1,0 +1,43 @@
+{
+  "utc_time": "2026-12-13T02:00:53.153980+00:00",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "triton": "3.6.0",
+    "liger-kernel": "0.5.10"
+  },
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "capability": [
+    7,
+    5
+  ],
+  "memory_bytes": 15636037632,
+  "seed": 42,
+  "rmsnorm_semantics": "FP32 arithmetic, eps=1e-6, offset=0, Liger gemma casting",
+  "training_timing": "forward + backward + fresh input clones for every provider",
+  "memory_metric": "peak allocated bytes minus live bytes before one invocation, after warmup",
+  "expanded_source_sha256": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+  "status": "passed",
+  "suite": "full",
+  "operators": [
+    "rmsnorm",
+    "swiglu",
+    "layernorm",
+    "geglu",
+    "rope",
+    "cross_entropy",
+    "linear_ce"
+  ],
+  "loss_timing": "events; same protocol for every loss provider; official 0.5.10 uses .item()",
+  "other_timing": "CUDA Graph with sustained warmup",
+  "training_scope": "forward + backward + independent input copies; RoPE upstream gradients copied",
+  "loss_scope": "unweighted mean, ignore_index=-100; FLCE gradients are prepared during forward",
+  "autocast": false,
+  "autotune": true,
+  "include_compile": false,
+  "check_only": false,
+  "layernorm_correctness": "FP64 mathematical oracle, outputs/gradients cast to input dtype; native PyTorch remains the performance baseline. FP16 affine gradients require relative L2 and normalized Linf <= 2*FP16 epsilon (0.001953125). Original elementwise comparisons are retained as diagnostics.",
+  "elementwise_deviation_count": 1
+}

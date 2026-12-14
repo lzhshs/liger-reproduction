@@ -1,0 +1,2574 @@
+[
+  {
+    "architecture": "rms_swiglu",
+    "op": "rmsnorm",
+    "mode": "forward_backward",
+    "best": {
+      "num_warps": 4
+    },
+    "selection_reason": "default_fastest",
+    "candidates": [
+      {
+        "config": {
+          "num_warps": 8
+        },
+        "median_ms": 0.06653099755446117,
+        "p25_ms": 0.06647599985202154,
+        "p75_ms": 0.06654999901851019,
+        "samples_ms": [
+          0.06653999785582225,
+          0.06647766629854839,
+          0.06646899878978729,
+          0.06653099755446117,
+          0.066580335299174,
+          0.06656000018119812,
+          0.06647433340549469
+        ],
+        "calls_per_sample": 96,
+        "warmup_elapsed_ms": 201.26515197753906
+      },
+      {
+        "config": {
+          "num_warps": 4
+        },
+        "median_ms": 0.058801998694737755,
+        "p25_ms": 0.05878116687138875,
+        "p75_ms": 0.05881950010855992,
+        "samples_ms": [
+          0.05886966486771902,
+          0.058730666836102806,
+          0.05881600081920624,
+          0.058801998694737755,
+          0.05879500011603037,
+          0.05876733362674713,
+          0.05882299939791361
+        ],
+        "calls_per_sample": 96,
+        "warmup_elapsed_ms": 202.46124267578125
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "rmsnorm",
+      "mode": "forward_backward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            256,
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            98304,
+            384,
+            1
+          ]
+        },
+        {
+          "shape": [
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "num_warps": 8
+        },
+        {
+          "num_warps": 4
+        }
+      ]
+    },
+    "search_wall_ms": 915.8091980007157,
+    "cache_key": "246e029faf81f25b4c1d57c2b5bf087f0d69fe3e730e8b59ffd3d815bca8cae4",
+    "cache_hit": false,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 1098.7905760011927
+  },
+  {
+    "architecture": "rms_swiglu",
+    "op": "rope",
+    "mode": "forward_backward",
+    "best": {
+      "num_warps": 4
+    },
+    "selection_reason": "default_fastest",
+    "candidates": [
+      {
+        "config": {
+          "num_warps": 4
+        },
+        "median_ms": 0.08698800206184387,
+        "p25_ms": 0.08696124702692032,
+        "p75_ms": 0.08761999756097794,
+        "samples_ms": [
+          0.08769100159406662,
+          0.08767999708652496,
+          0.08755999803543091,
+          0.08698800206184387,
+          0.08693850040435791,
+          0.08696849644184113,
+          0.08695399761199951
+        ],
+        "calls_per_sample": 64,
+        "warmup_elapsed_ms": 210.48524475097656
+      },
+      {
+        "config": {
+          "num_warps": 8
+        },
+        "median_ms": 0.12041100114583969,
+        "p25_ms": 0.11938150227069855,
+        "p75_ms": 0.12048375234007835,
+        "samples_ms": [
+          0.1204800009727478,
+          0.1204875037074089,
+          0.12041100114583969,
+          0.12051200121641159,
+          0.11977200210094452,
+          0.11899100244045258,
+          0.11893749982118607
+        ],
+        "calls_per_sample": 64,
+        "warmup_elapsed_ms": 204.77285766601562
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "rope",
+      "mode": "forward_backward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            6,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            98304,
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            4,
+            3,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            49152,
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            1,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            1,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            16384,
+            64,
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "num_warps": 4
+        },
+        {
+          "num_warps": 8
+        }
+      ]
+    },
+    "search_wall_ms": 805.5773950000003,
+    "cache_key": "5767f4b0ce2440eba4bb91303d1e8582ce3d12996158ca2b94cca62d9773e507",
+    "cache_hit": false,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 981.7412160009553
+  },
+  {
+    "architecture": "rms_swiglu",
+    "op": "swiglu",
+    "mode": "forward_backward",
+    "best": {
+      "block_size": 256,
+      "num_warps": 8
+    },
+    "selection_reason": "lowest_median",
+    "candidates": [
+      {
+        "config": {
+          "block_size": 128,
+          "num_warps": 4
+        },
+        "median_ms": 0.2067829966545105,
+        "p25_ms": 0.20672499388456345,
+        "p75_ms": 0.20691750198602676,
+        "samples_ms": [
+          0.20687299966812134,
+          0.20719900727272034,
+          0.2069620043039322,
+          0.2067199945449829,
+          0.2067829966545105,
+          0.20672999322414398,
+          0.2065580040216446
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 212.0087432861328
+      },
+      {
+        "config": {
+          "block_size": 1024,
+          "num_warps": 4
+        },
+        "median_ms": 0.21401099860668182,
+        "p25_ms": 0.2138880044221878,
+        "p75_ms": 0.21404200047254562,
+        "samples_ms": [
+          0.21431100368499756,
+          0.21401600539684296,
+          0.2138880044221878,
+          0.21401099860668182,
+          0.2140679955482483,
+          0.2138880044221878,
+          0.21376000344753265
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 205.92172241210938
+      },
+      {
+        "config": {
+          "block_size": 256,
+          "num_warps": 4
+        },
+        "median_ms": 0.2109519988298416,
+        "p25_ms": 0.21094399690628052,
+        "p75_ms": 0.2111324965953827,
+        "samples_ms": [
+          0.21113599836826324,
+          0.21112899482250214,
+          0.21094399690628052,
+          0.21080900728702545,
+          0.21094399690628052,
+          0.2109519988298416,
+          0.2112639993429184
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 203.08966064453125
+      },
+      {
+        "config": {
+          "block_size": 256,
+          "num_warps": 8
+        },
+        "median_ms": 0.20667099952697754,
+        "p25_ms": 0.2065880000591278,
+        "p75_ms": 0.206836998462677,
+        "samples_ms": [
+          0.206836998462677,
+          0.206836998462677,
+          0.20667099952697754,
+          0.2064639925956726,
+          0.20658600330352783,
+          0.20658999681472778,
+          0.20694699883460999
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 212.00425720214844
+      },
+      {
+        "config": {
+          "block_size": 512,
+          "num_warps": 8
+        },
+        "median_ms": 0.21145600080490112,
+        "p25_ms": 0.2112319990992546,
+        "p75_ms": 0.21159099787473679,
+        "samples_ms": [
+          0.21184000372886658,
+          0.2115979939699173,
+          0.21158400177955627,
+          0.21145600080490112,
+          0.21132799983024597,
+          0.21113599836826324,
+          0.21113599836826324
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 203.3167724609375
+      },
+      {
+        "config": {
+          "block_size": 512,
+          "num_warps": 4
+        },
+        "median_ms": 0.21401600539684296,
+        "p25_ms": 0.21398450434207916,
+        "p75_ms": 0.21417300403118134,
+        "samples_ms": [
+          0.21448799967765808,
+          0.2138880044221878,
+          0.21401600539684296,
+          0.21420200169086456,
+          0.21395300328731537,
+          0.21401600539684296,
+          0.2141440063714981
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 206.06314086914062
+      },
+      {
+        "config": {
+          "block_size": 1024,
+          "num_warps": 8
+        },
+        "median_ms": 0.21409399807453156,
+        "p25_ms": 0.21395650506019592,
+        "p75_ms": 0.21415100246667862,
+        "samples_ms": [
+          0.21409399807453156,
+          0.21420800685882568,
+          0.2138960063457489,
+          0.2138880044221878,
+          0.21420800685882568,
+          0.21409399807453156,
+          0.21401700377464294
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 206.2302703857422
+      },
+      {
+        "config": {
+          "block_size": 128,
+          "num_warps": 8
+        },
+        "median_ms": 0.21131399273872375,
+        "p25_ms": 0.21125449985265732,
+        "p75_ms": 0.21141300350427628,
+        "samples_ms": [
+          0.211434006690979,
+          0.21139200031757355,
+          0.21131399273872375,
+          0.2112639993429184,
+          0.21159900724887848,
+          0.21124500036239624,
+          0.21119999885559082
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 203.22303771972656
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "swiglu",
+      "mode": "forward_backward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            256,
+            1024
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            262144,
+            1024,
+            1
+          ]
+        },
+        {
+          "shape": [
+            4,
+            256,
+            1024
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            262144,
+            1024,
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "block_size": 128,
+          "num_warps": 4
+        },
+        {
+          "block_size": 1024,
+          "num_warps": 4
+        },
+        {
+          "block_size": 256,
+          "num_warps": 4
+        },
+        {
+          "block_size": 256,
+          "num_warps": 8
+        },
+        {
+          "block_size": 512,
+          "num_warps": 8
+        },
+        {
+          "block_size": 512,
+          "num_warps": 4
+        },
+        {
+          "block_size": 1024,
+          "num_warps": 8
+        },
+        {
+          "block_size": 128,
+          "num_warps": 8
+        }
+      ]
+    },
+    "search_wall_ms": 3443.398351000724,
+    "cache_key": "a50574f5f69ec944c10a4ab4e3633942eb99c1ea967bd6286473254948f83f3a",
+    "cache_hit": false,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 3632.4494979999145
+  },
+  {
+    "architecture": "rms_swiglu",
+    "op": "linear_ce",
+    "mode": "forward_backward",
+    "best": {
+      "chunk_size": 512,
+      "block_size": 4096,
+      "num_warps": 4
+    },
+    "selection_reason": "lowest_median",
+    "candidates": [
+      {
+        "config": {
+          "chunk_size": 64,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        "median_ms": 9.833971405029297,
+        "p25_ms": 9.645916748046876,
+        "p75_ms": 9.911497497558592,
+        "samples_ms": [
+          8.588921356201173,
+          10.541433715820313,
+          9.952460479736327,
+          9.833971405029297,
+          9.870534515380859,
+          9.733439636230468,
+          9.558393859863282
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 512,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        "median_ms": 6.66974105834961,
+        "p25_ms": 6.614633560180664,
+        "p75_ms": 6.750969696044922,
+        "samples_ms": [
+          6.804787445068359,
+          6.61852798461914,
+          6.607788848876953,
+          6.610739135742188,
+          6.66974105834961,
+          6.747577667236328,
+          6.754361724853515
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 64,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        "median_ms": 9.717113494873047,
+        "p25_ms": 9.683705520629882,
+        "p75_ms": 9.796620559692382,
+        "samples_ms": [
+          9.717113494873047,
+          9.846969604492188,
+          9.651058959960938,
+          9.625599670410157,
+          9.716352081298828,
+          9.793612670898437,
+          9.799628448486327
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 128,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        "median_ms": 8.331263732910156,
+        "p25_ms": 8.285107421875,
+        "p75_ms": 8.371148681640626,
+        "samples_ms": [
+          8.219404602050782,
+          8.331263732910156,
+          8.298086547851563,
+          8.427519989013671,
+          8.395590209960938,
+          8.272128295898437,
+          8.346707153320313
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 128,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        "median_ms": 8.191942596435547,
+        "p25_ms": 8.171939468383789,
+        "p75_ms": 8.239494323730469,
+        "samples_ms": [
+          8.20101089477539,
+          8.191942596435547,
+          8.181171417236328,
+          8.16270751953125,
+          8.101471710205079,
+          8.277977752685548,
+          8.459059143066407
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 32,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        "median_ms": 13.050169372558594,
+        "p25_ms": 13.028809356689454,
+        "p75_ms": 13.064957427978516,
+        "samples_ms": [
+          13.050169372558594,
+          13.063258361816406,
+          13.02209930419922,
+          13.035519409179688,
+          13.072787475585937,
+          13.066656494140625,
+          13.01541748046875
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 32,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        "median_ms": 13.270803833007813,
+        "p25_ms": 13.148556518554688,
+        "p75_ms": 13.302461242675783,
+        "samples_ms": [
+          13.071615600585938,
+          13.315206909179688,
+          13.61673583984375,
+          13.289715576171876,
+          13.270803833007813,
+          13.163282775878907,
+          13.133830261230468
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 512,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        "median_ms": 6.706387329101562,
+        "p25_ms": 6.704563140869141,
+        "p75_ms": 6.709503936767578,
+        "samples_ms": [
+          6.72767333984375,
+          6.706387329101562,
+          6.70145263671875,
+          6.707462310791016,
+          6.71154556274414,
+          6.703135681152344,
+          6.705990600585937
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "linear_ce",
+      "mode": "forward_backward",
+      "timing": "events",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            1024,
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            384,
+            1
+          ]
+        },
+        {
+          "shape": [
+            8192,
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            384,
+            1
+          ]
+        },
+        {
+          "shape": [
+            1024
+          ],
+          "dtype": "torch.int64",
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "chunk_size": 64,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        {
+          "chunk_size": 512,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        {
+          "chunk_size": 64,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        {
+          "chunk_size": 128,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        {
+          "chunk_size": 128,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        {
+          "chunk_size": 32,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        {
+          "chunk_size": 32,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        {
+          "chunk_size": 512,
+          "block_size": 4096,
+          "num_warps": 8
+        }
+      ]
+    },
+    "search_wall_ms": 3181.2814060012897,
+    "cache_key": "c6a76ba9171e25a8349c195709fecb584fc9bbc73695e7c7d68e2b4a24d34395",
+    "cache_hit": false,
+    "timing": "events",
+    "prepare_wall_ms": 3357.6655910001136
+  },
+  {
+    "architecture": "rms_swiglu",
+    "op": "rmsnorm",
+    "mode": "forward",
+    "best": {
+      "num_warps": 4
+    },
+    "selection_reason": "default_fastest",
+    "candidates": [
+      {
+        "config": {
+          "num_warps": 8
+        },
+        "median_ms": 0.011433142636503493,
+        "p25_ms": 0.011427643043654305,
+        "p75_ms": 0.011455821139471871,
+        "samples_ms": [
+          0.011529143367494856,
+          0.01147385686635971,
+          0.01142564309494836,
+          0.011426857539585658,
+          0.011433142636503493,
+          0.011428428547722953,
+          0.011437785412584032
+        ],
+        "calls_per_sample": 448,
+        "warmup_elapsed_ms": 211.34133911132812
+      },
+      {
+        "config": {
+          "num_warps": 4
+        },
+        "median_ms": 0.008434631322559557,
+        "p25_ms": 0.00842734190978502,
+        "p75_ms": 0.008445421331807187,
+        "samples_ms": [
+          0.008426894482813384,
+          0.008445421331807187,
+          0.008434631322559557,
+          0.008445421331807187,
+          0.00846147380377117,
+          0.008421789658697028,
+          0.008427789336756655
+        ],
+        "calls_per_sample": 608,
+        "warmup_elapsed_ms": 206.5789794921875
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "rmsnorm",
+      "mode": "forward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            256,
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            98304,
+            384,
+            1
+          ]
+        },
+        {
+          "shape": [
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "num_warps": 8
+        },
+        {
+          "num_warps": 4
+        }
+      ]
+    },
+    "search_wall_ms": 546.8884170004458,
+    "cache_key": "413fe524cc6af1ca616a4fef9efa637ffa9b1fbddaee236fc2a400597605fa95",
+    "cache_hit": false,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 722.4754649996612
+  },
+  {
+    "architecture": "rms_swiglu",
+    "op": "rope",
+    "mode": "forward",
+    "best": {
+      "num_warps": 4
+    },
+    "selection_reason": "default_fastest",
+    "candidates": [
+      {
+        "config": {
+          "num_warps": 4
+        },
+        "median_ms": 0.027689332763353985,
+        "p25_ms": 0.0276828333735466,
+        "p75_ms": 0.027698417504628498,
+        "samples_ms": [
+          0.027679999669392902,
+          0.027696167429288227,
+          0.027667167286078136,
+          0.02770066757996877,
+          0.027685667077700298,
+          0.027689332763353985,
+          0.02772866686185201
+        ],
+        "calls_per_sample": 192,
+        "warmup_elapsed_ms": 202.70396423339844
+      },
+      {
+        "config": {
+          "num_warps": 8
+        },
+        "median_ms": 0.0437919981777668,
+        "p25_ms": 0.04330799914896488,
+        "p75_ms": 0.04418312385678291,
+        "samples_ms": [
+          0.04330874979496002,
+          0.04330724850296974,
+          0.043305251747369766,
+          0.0437919981777668,
+          0.04420575127005577,
+          0.04418199881911278,
+          0.04418424889445305
+        ],
+        "calls_per_sample": 128,
+        "warmup_elapsed_ms": 203.5036163330078
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "rope",
+      "mode": "forward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            6,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            98304,
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            4,
+            3,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            49152,
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            1,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            1,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            16384,
+            64,
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "num_warps": 4
+        },
+        {
+          "num_warps": 8
+        }
+      ]
+    },
+    "search_wall_ms": 549.8379309992742,
+    "cache_key": "1dce6b5f41eb3f5b4e6b26eea3bff01d180e248b7fb3c533972effda40ae8d69",
+    "cache_hit": false,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 720.904656998755
+  },
+  {
+    "architecture": "rms_swiglu",
+    "op": "swiglu",
+    "mode": "forward",
+    "best": {
+      "block_size": 256,
+      "num_warps": 8
+    },
+    "selection_reason": "lowest_median",
+    "candidates": [
+      {
+        "config": {
+          "block_size": 512,
+          "num_warps": 4
+        },
+        "median_ms": 0.05229666829109192,
+        "p25_ms": 0.052244332929452256,
+        "p75_ms": 0.05239083369572957,
+        "samples_ms": [
+          0.05229666829109192,
+          0.0524509996175766,
+          0.05226666728655497,
+          0.05218133330345154,
+          0.05222199857234955,
+          0.052330667773882546,
+          0.052456999818483986
+        ],
+        "calls_per_sample": 96,
+        "warmup_elapsed_ms": 201.43276977539062
+      },
+      {
+        "config": {
+          "block_size": 128,
+          "num_warps": 8
+        },
+        "median_ms": 0.060663665334383644,
+        "p25_ms": 0.06064600000778834,
+        "p75_ms": 0.06067116558551788,
+        "samples_ms": [
+          0.06065733234087626,
+          0.06063466767470042,
+          0.06067033112049103,
+          0.06067200005054474,
+          0.06069900095462799,
+          0.060632998744646706,
+          0.060663665334383644
+        ],
+        "calls_per_sample": 96,
+        "warmup_elapsed_ms": 210.98422241210938
+      },
+      {
+        "config": {
+          "block_size": 1024,
+          "num_warps": 8
+        },
+        "median_ms": 0.05303466816743215,
+        "p25_ms": 0.05291983236869176,
+        "p75_ms": 0.053097667793432876,
+        "samples_ms": [
+          0.052954331040382385,
+          0.05314133564631144,
+          0.053104668855667114,
+          0.05303466816743215,
+          0.05288533369700114,
+          0.05286400020122528,
+          0.05309066673119863
+        ],
+        "calls_per_sample": 96,
+        "warmup_elapsed_ms": 203.224609375
+      },
+      {
+        "config": {
+          "block_size": 256,
+          "num_warps": 4
+        },
+        "median_ms": 0.05173474922776222,
+        "p25_ms": 0.05172012560069561,
+        "p75_ms": 0.05175512470304966,
+        "samples_ms": [
+          0.05173474922776222,
+          0.051653750240802765,
+          0.05180399864912033,
+          0.051712751388549805,
+          0.051727499812841415,
+          0.0517439991235733,
+          0.051766250282526016
+        ],
+        "calls_per_sample": 128,
+        "warmup_elapsed_ms": 208.8618621826172
+      },
+      {
+        "config": {
+          "block_size": 256,
+          "num_warps": 8
+        },
+        "median_ms": 0.04975999891757965,
+        "p25_ms": 0.04975087568163872,
+        "p75_ms": 0.04977387562394142,
+        "samples_ms": [
+          0.04975999891757965,
+          0.049784500151872635,
+          0.04975225031375885,
+          0.04974399879574776,
+          0.04976850003004074,
+          0.049749501049518585,
+          0.0497792512178421
+        ],
+        "calls_per_sample": 128,
+        "warmup_elapsed_ms": 200.8856658935547
+      },
+      {
+        "config": {
+          "block_size": 512,
+          "num_warps": 8
+        },
+        "median_ms": 0.05135999992489815,
+        "p25_ms": 0.05131462402641773,
+        "p75_ms": 0.05143287591636181,
+        "samples_ms": [
+          0.05145550146698952,
+          0.05128474906086922,
+          0.05135999992489815,
+          0.051456499844789505,
+          0.05134449899196625,
+          0.0514102503657341,
+          0.051213499158620834
+        ],
+        "calls_per_sample": 128,
+        "warmup_elapsed_ms": 207.58326721191406
+      },
+      {
+        "config": {
+          "block_size": 1024,
+          "num_warps": 4
+        },
+        "median_ms": 0.05277733504772186,
+        "p25_ms": 0.05268233269453049,
+        "p75_ms": 0.05286166568597157,
+        "samples_ms": [
+          0.05286400020122528,
+          0.05277733504772186,
+          0.052658999959627785,
+          0.052696665128072105,
+          0.05285933117071787,
+          0.05286566913127899,
+          0.05266800026098887
+        ],
+        "calls_per_sample": 96,
+        "warmup_elapsed_ms": 202.82861328125
+      },
+      {
+        "config": {
+          "block_size": 128,
+          "num_warps": 4
+        },
+        "median_ms": 0.04979199916124344,
+        "p25_ms": 0.04978574998676777,
+        "p75_ms": 0.049806250259280205,
+        "samples_ms": [
+          0.04978200048208237,
+          0.04978949949145317,
+          0.04976800084114075,
+          0.049804750829935074,
+          0.04979199916124344,
+          0.049807749688625336,
+          0.04981499910354614
+        ],
+        "calls_per_sample": 128,
+        "warmup_elapsed_ms": 201.0153350830078
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "swiglu",
+      "mode": "forward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            256,
+            1024
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            262144,
+            1024,
+            1
+          ]
+        },
+        {
+          "shape": [
+            4,
+            256,
+            1024
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            262144,
+            1024,
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "block_size": 512,
+          "num_warps": 4
+        },
+        {
+          "block_size": 128,
+          "num_warps": 8
+        },
+        {
+          "block_size": 1024,
+          "num_warps": 8
+        },
+        {
+          "block_size": 256,
+          "num_warps": 4
+        },
+        {
+          "block_size": 256,
+          "num_warps": 8
+        },
+        {
+          "block_size": 512,
+          "num_warps": 8
+        },
+        {
+          "block_size": 1024,
+          "num_warps": 4
+        },
+        {
+          "block_size": 128,
+          "num_warps": 4
+        }
+      ]
+    },
+    "search_wall_ms": 2171.4342960003705,
+    "cache_key": "5c10441d70bd7d41efcbfb660b28a79f795fd93214bd72c1416dc12fc46e325c",
+    "cache_hit": false,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 2358.465318000526
+  },
+  {
+    "architecture": "ln_geglu",
+    "op": "layernorm",
+    "mode": "forward_backward",
+    "best": {
+      "num_warps": 4
+    },
+    "selection_reason": "default_fastest",
+    "candidates": [
+      {
+        "config": {
+          "num_warps": 8
+        },
+        "median_ms": 0.08716899901628494,
+        "p25_ms": 0.08712049946188927,
+        "p75_ms": 0.087203249335289,
+        "samples_ms": [
+          0.08722250163555145,
+          0.08725400269031525,
+          0.08709649741649628,
+          0.08714450150728226,
+          0.08707050234079361,
+          0.08716899901628494,
+          0.08718399703502655
+        ],
+        "calls_per_sample": 64,
+        "warmup_elapsed_ms": 210.95004272460938
+      },
+      {
+        "config": {
+          "num_warps": 4
+        },
+        "median_ms": 0.07101866602897644,
+        "p25_ms": 0.0710079992810885,
+        "p75_ms": 0.07104116678237915,
+        "samples_ms": [
+          0.07097566624482472,
+          0.07101866602897644,
+          0.07101866602897644,
+          0.07101866602897644,
+          0.07099733253320058,
+          0.07106366753578186,
+          0.07111133138338725
+        ],
+        "calls_per_sample": 96,
+        "warmup_elapsed_ms": 204.0021514892578
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "layernorm",
+      "mode": "forward_backward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            256,
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            98304,
+            384,
+            1
+          ]
+        },
+        {
+          "shape": [
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            1
+          ]
+        },
+        {
+          "shape": [
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "num_warps": 8
+        },
+        {
+          "num_warps": 4
+        }
+      ]
+    },
+    "search_wall_ms": 969.1985730005399,
+    "cache_key": "8bc3ac5f08b6494893970e20e05a48d0f18368e889117dc014227c5a57abd42f",
+    "cache_hit": false,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 1155.928660000427
+  },
+  {
+    "architecture": "ln_geglu",
+    "op": "rope",
+    "mode": "forward_backward",
+    "best": {
+      "num_warps": 4
+    },
+    "selection_reason": "default_fastest",
+    "candidates": [
+      {
+        "config": {
+          "num_warps": 4
+        },
+        "median_ms": 0.08698800206184387,
+        "p25_ms": 0.08696124702692032,
+        "p75_ms": 0.08761999756097794,
+        "samples_ms": [
+          0.08769100159406662,
+          0.08767999708652496,
+          0.08755999803543091,
+          0.08698800206184387,
+          0.08693850040435791,
+          0.08696849644184113,
+          0.08695399761199951
+        ],
+        "calls_per_sample": 64,
+        "warmup_elapsed_ms": 210.48524475097656
+      },
+      {
+        "config": {
+          "num_warps": 8
+        },
+        "median_ms": 0.12041100114583969,
+        "p25_ms": 0.11938150227069855,
+        "p75_ms": 0.12048375234007835,
+        "samples_ms": [
+          0.1204800009727478,
+          0.1204875037074089,
+          0.12041100114583969,
+          0.12051200121641159,
+          0.11977200210094452,
+          0.11899100244045258,
+          0.11893749982118607
+        ],
+        "calls_per_sample": 64,
+        "warmup_elapsed_ms": 204.77285766601562
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "rope",
+      "mode": "forward_backward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            6,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            98304,
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            4,
+            3,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            49152,
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            1,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            1,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            16384,
+            64,
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "num_warps": 4
+        },
+        {
+          "num_warps": 8
+        }
+      ]
+    },
+    "search_wall_ms": 805.5773950000003,
+    "cache_key": "5767f4b0ce2440eba4bb91303d1e8582ce3d12996158ca2b94cca62d9773e507",
+    "cache_hit": true,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 28.403739001078065
+  },
+  {
+    "architecture": "ln_geglu",
+    "op": "geglu",
+    "mode": "forward_backward",
+    "best": {
+      "block_size": 256,
+      "num_warps": 4
+    },
+    "selection_reason": "default_fastest",
+    "candidates": [
+      {
+        "config": {
+          "block_size": 1024,
+          "num_warps": 8
+        },
+        "median_ms": 0.21218499541282654,
+        "p25_ms": 0.21208249777555466,
+        "p75_ms": 0.21222050487995148,
+        "samples_ms": [
+          0.21218499541282654,
+          0.212351992726326,
+          0.21202999353408813,
+          0.2121109962463379,
+          0.21221700310707092,
+          0.21222400665283203,
+          0.21205399930477142
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 204.2491455078125
+      },
+      {
+        "config": {
+          "block_size": 256,
+          "num_warps": 8
+        },
+        "median_ms": 0.20595499873161316,
+        "p25_ms": 0.20591799914836884,
+        "p75_ms": 0.20596399903297424,
+        "samples_ms": [
+          0.20607499778270721,
+          0.20595499873161316,
+          0.2059520035982132,
+          0.20596499741077423,
+          0.20574699342250824,
+          0.20596300065517426,
+          0.20588399469852448
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 211.5072021484375
+      },
+      {
+        "config": {
+          "block_size": 256,
+          "num_warps": 4
+        },
+        "median_ms": 0.205702006816864,
+        "p25_ms": 0.20562949776649475,
+        "p75_ms": 0.2059200033545494,
+        "samples_ms": [
+          0.20569099485874176,
+          0.20582400262355804,
+          0.2062070071697235,
+          0.20601600408554077,
+          0.205702006816864,
+          0.20550400018692017,
+          0.20556800067424774
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 211.33792114257812
+      },
+      {
+        "config": {
+          "block_size": 128,
+          "num_warps": 8
+        },
+        "median_ms": 0.21364900469779968,
+        "p25_ms": 0.2136325016617775,
+        "p75_ms": 0.21372149884700775,
+        "samples_ms": [
+          0.21408000588417053,
+          0.21376000344753265,
+          0.21364900469779968,
+          0.21368299424648285,
+          0.21359099447727203,
+          0.2136320024728775,
+          0.2136330008506775
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 205.61724853515625
+      },
+      {
+        "config": {
+          "block_size": 128,
+          "num_warps": 4
+        },
+        "median_ms": 0.20640000700950623,
+        "p25_ms": 0.2063020020723343,
+        "p75_ms": 0.2064400017261505,
+        "samples_ms": [
+          0.2065660059452057,
+          0.20640000700950623,
+          0.20624099671840668,
+          0.2064650058746338,
+          0.2063480019569397,
+          0.20625600218772888,
+          0.20641499757766724
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 211.96595764160156
+      },
+      {
+        "config": {
+          "block_size": 1024,
+          "num_warps": 4
+        },
+        "median_ms": 0.21408699452877045,
+        "p25_ms": 0.21387799829244614,
+        "p75_ms": 0.21417149901390076,
+        "samples_ms": [
+          0.21383799612522125,
+          0.21420599520206451,
+          0.214137002825737,
+          0.21408699452877045,
+          0.21388499438762665,
+          0.21427200734615326,
+          0.21387100219726562
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 206.15811157226562
+      },
+      {
+        "config": {
+          "block_size": 512,
+          "num_warps": 4
+        },
+        "median_ms": 0.21247200667858124,
+        "p25_ms": 0.2123265042901039,
+        "p75_ms": 0.21251199394464493,
+        "samples_ms": [
+          0.21227000653743744,
+          0.21267199516296387,
+          0.2120320051908493,
+          0.21247200667858124,
+          0.21254399418830872,
+          0.21238300204277039,
+          0.21247999370098114
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 204.37811279296875
+      },
+      {
+        "config": {
+          "block_size": 512,
+          "num_warps": 8
+        },
+        "median_ms": 0.20686599612236023,
+        "p25_ms": 0.20671150088310242,
+        "p75_ms": 0.20704899728298187,
+        "samples_ms": [
+          0.2070930004119873,
+          0.206728994846344,
+          0.20669400691986084,
+          0.20665599405765533,
+          0.20700499415397644,
+          0.20686599612236023,
+          0.20716799795627594
+        ],
+        "calls_per_sample": 32,
+        "warmup_elapsed_ms": 212.39401245117188
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "geglu",
+      "mode": "forward_backward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            256,
+            1024
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            262144,
+            1024,
+            1
+          ]
+        },
+        {
+          "shape": [
+            4,
+            256,
+            1024
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            262144,
+            1024,
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "block_size": 1024,
+          "num_warps": 8
+        },
+        {
+          "block_size": 256,
+          "num_warps": 8
+        },
+        {
+          "block_size": 256,
+          "num_warps": 4
+        },
+        {
+          "block_size": 128,
+          "num_warps": 8
+        },
+        {
+          "block_size": 128,
+          "num_warps": 4
+        },
+        {
+          "block_size": 1024,
+          "num_warps": 4
+        },
+        {
+          "block_size": 512,
+          "num_warps": 4
+        },
+        {
+          "block_size": 512,
+          "num_warps": 8
+        }
+      ]
+    },
+    "search_wall_ms": 4172.707067000374,
+    "cache_key": "03ce1357ab1ad3f88264472cf2800fb0e8655c19e6a6306ae976b2f478c2ea1c",
+    "cache_hit": false,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 4356.946185000197
+  },
+  {
+    "architecture": "ln_geglu",
+    "op": "linear_ce",
+    "mode": "forward_backward",
+    "best": {
+      "chunk_size": 512,
+      "block_size": 4096,
+      "num_warps": 4
+    },
+    "selection_reason": "lowest_median",
+    "candidates": [
+      {
+        "config": {
+          "chunk_size": 64,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        "median_ms": 9.833971405029297,
+        "p25_ms": 9.645916748046876,
+        "p75_ms": 9.911497497558592,
+        "samples_ms": [
+          8.588921356201173,
+          10.541433715820313,
+          9.952460479736327,
+          9.833971405029297,
+          9.870534515380859,
+          9.733439636230468,
+          9.558393859863282
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 512,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        "median_ms": 6.66974105834961,
+        "p25_ms": 6.614633560180664,
+        "p75_ms": 6.750969696044922,
+        "samples_ms": [
+          6.804787445068359,
+          6.61852798461914,
+          6.607788848876953,
+          6.610739135742188,
+          6.66974105834961,
+          6.747577667236328,
+          6.754361724853515
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 64,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        "median_ms": 9.717113494873047,
+        "p25_ms": 9.683705520629882,
+        "p75_ms": 9.796620559692382,
+        "samples_ms": [
+          9.717113494873047,
+          9.846969604492188,
+          9.651058959960938,
+          9.625599670410157,
+          9.716352081298828,
+          9.793612670898437,
+          9.799628448486327
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 128,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        "median_ms": 8.331263732910156,
+        "p25_ms": 8.285107421875,
+        "p75_ms": 8.371148681640626,
+        "samples_ms": [
+          8.219404602050782,
+          8.331263732910156,
+          8.298086547851563,
+          8.427519989013671,
+          8.395590209960938,
+          8.272128295898437,
+          8.346707153320313
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 128,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        "median_ms": 8.191942596435547,
+        "p25_ms": 8.171939468383789,
+        "p75_ms": 8.239494323730469,
+        "samples_ms": [
+          8.20101089477539,
+          8.191942596435547,
+          8.181171417236328,
+          8.16270751953125,
+          8.101471710205079,
+          8.277977752685548,
+          8.459059143066407
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 32,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        "median_ms": 13.050169372558594,
+        "p25_ms": 13.028809356689454,
+        "p75_ms": 13.064957427978516,
+        "samples_ms": [
+          13.050169372558594,
+          13.063258361816406,
+          13.02209930419922,
+          13.035519409179688,
+          13.072787475585937,
+          13.066656494140625,
+          13.01541748046875
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 32,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        "median_ms": 13.270803833007813,
+        "p25_ms": 13.148556518554688,
+        "p75_ms": 13.302461242675783,
+        "samples_ms": [
+          13.071615600585938,
+          13.315206909179688,
+          13.61673583984375,
+          13.289715576171876,
+          13.270803833007813,
+          13.163282775878907,
+          13.133830261230468
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      },
+      {
+        "config": {
+          "chunk_size": 512,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        "median_ms": 6.706387329101562,
+        "p25_ms": 6.704563140869141,
+        "p75_ms": 6.709503936767578,
+        "samples_ms": [
+          6.72767333984375,
+          6.706387329101562,
+          6.70145263671875,
+          6.707462310791016,
+          6.71154556274414,
+          6.703135681152344,
+          6.705990600585937
+        ],
+        "calls_per_sample": 5,
+        "warmup_elapsed_ms": 0.0
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "linear_ce",
+      "mode": "forward_backward",
+      "timing": "events",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            1024,
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            384,
+            1
+          ]
+        },
+        {
+          "shape": [
+            8192,
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            384,
+            1
+          ]
+        },
+        {
+          "shape": [
+            1024
+          ],
+          "dtype": "torch.int64",
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "chunk_size": 64,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        {
+          "chunk_size": 512,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        {
+          "chunk_size": 64,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        {
+          "chunk_size": 128,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        {
+          "chunk_size": 128,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        {
+          "chunk_size": 32,
+          "block_size": 4096,
+          "num_warps": 4
+        },
+        {
+          "chunk_size": 32,
+          "block_size": 4096,
+          "num_warps": 8
+        },
+        {
+          "chunk_size": 512,
+          "block_size": 4096,
+          "num_warps": 8
+        }
+      ]
+    },
+    "search_wall_ms": 3181.2814060012897,
+    "cache_key": "c6a76ba9171e25a8349c195709fecb584fc9bbc73695e7c7d68e2b4a24d34395",
+    "cache_hit": true,
+    "timing": "events",
+    "prepare_wall_ms": 32.63737299857894
+  },
+  {
+    "architecture": "ln_geglu",
+    "op": "layernorm",
+    "mode": "forward",
+    "best": {
+      "num_warps": 4
+    },
+    "selection_reason": "default_fastest",
+    "candidates": [
+      {
+        "config": {
+          "num_warps": 4
+        },
+        "median_ms": 0.010861857661179133,
+        "p25_ms": 0.010848464710371836,
+        "p75_ms": 0.010863571294716427,
+        "samples_ms": [
+          0.010833285748958588,
+          0.010848143271037511,
+          0.01084878614970616,
+          0.010875857302120753,
+          0.010862499475479126,
+          0.010864643113953727,
+          0.010861857661179133
+        ],
+        "calls_per_sample": 448,
+        "warmup_elapsed_ms": 200.97637939453125
+      },
+      {
+        "config": {
+          "num_warps": 8
+        },
+        "median_ms": 0.015863800048828126,
+        "p25_ms": 0.015860500186681746,
+        "p75_ms": 0.01586870029568672,
+        "samples_ms": [
+          0.015871800482273102,
+          0.01586180031299591,
+          0.01586560010910034,
+          0.015863800048828126,
+          0.01585640013217926,
+          0.015873800218105315,
+          0.015859200060367583
+        ],
+        "calls_per_sample": 320,
+        "warmup_elapsed_ms": 201.67843627929688
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "layernorm",
+      "mode": "forward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            256,
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            98304,
+            384,
+            1
+          ]
+        },
+        {
+          "shape": [
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            1
+          ]
+        },
+        {
+          "shape": [
+            384
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "num_warps": 4
+        },
+        {
+          "num_warps": 8
+        }
+      ]
+    },
+    "search_wall_ms": 537.011000998973,
+    "cache_key": "2f819eec71217c4fe1f03d2122f4ea8e2ae6adcb7cea3b69f7b01a4871ff5569",
+    "cache_hit": false,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 715.1139029992919
+  },
+  {
+    "architecture": "ln_geglu",
+    "op": "rope",
+    "mode": "forward",
+    "best": {
+      "num_warps": 4
+    },
+    "selection_reason": "default_fastest",
+    "candidates": [
+      {
+        "config": {
+          "num_warps": 4
+        },
+        "median_ms": 0.027689332763353985,
+        "p25_ms": 0.0276828333735466,
+        "p75_ms": 0.027698417504628498,
+        "samples_ms": [
+          0.027679999669392902,
+          0.027696167429288227,
+          0.027667167286078136,
+          0.02770066757996877,
+          0.027685667077700298,
+          0.027689332763353985,
+          0.02772866686185201
+        ],
+        "calls_per_sample": 192,
+        "warmup_elapsed_ms": 202.70396423339844
+      },
+      {
+        "config": {
+          "num_warps": 8
+        },
+        "median_ms": 0.0437919981777668,
+        "p25_ms": 0.04330799914896488,
+        "p75_ms": 0.04418312385678291,
+        "samples_ms": [
+          0.04330874979496002,
+          0.04330724850296974,
+          0.043305251747369766,
+          0.0437919981777668,
+          0.04420575127005577,
+          0.04418199881911278,
+          0.04418424889445305
+        ],
+        "calls_per_sample": 128,
+        "warmup_elapsed_ms": 203.5036163330078
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "rope",
+      "mode": "forward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            6,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            98304,
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            4,
+            3,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            49152,
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            1,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            16384,
+            64,
+            1
+          ]
+        },
+        {
+          "shape": [
+            1,
+            256,
+            64
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            16384,
+            64,
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "num_warps": 4
+        },
+        {
+          "num_warps": 8
+        }
+      ]
+    },
+    "search_wall_ms": 549.8379309992742,
+    "cache_key": "1dce6b5f41eb3f5b4e6b26eea3bff01d180e248b7fb3c533972effda40ae8d69",
+    "cache_hit": true,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 29.420962999211042
+  },
+  {
+    "architecture": "ln_geglu",
+    "op": "geglu",
+    "mode": "forward",
+    "best": {
+      "block_size": 256,
+      "num_warps": 8
+    },
+    "selection_reason": "lowest_median",
+    "candidates": [
+      {
+        "config": {
+          "block_size": 256,
+          "num_warps": 4
+        },
+        "median_ms": 0.05109674856066704,
+        "p25_ms": 0.051070500165224075,
+        "p75_ms": 0.05111200176179409,
+        "samples_ms": [
+          0.05110400170087814,
+          0.05105600133538246,
+          0.05112000182271004,
+          0.05131300166249275,
+          0.05107324942946434,
+          0.05106775090098381,
+          0.05109674856066704
+        ],
+        "calls_per_sample": 128,
+        "warmup_elapsed_ms": 207.0137939453125
+      },
+      {
+        "config": {
+          "block_size": 1024,
+          "num_warps": 4
+        },
+        "median_ms": 0.053399667143821716,
+        "p25_ms": 0.05339566618204117,
+        "p75_ms": 0.05342583358287811,
+        "samples_ms": [
+          0.053399667143821716,
+          0.053418333331743874,
+          0.0533519983291626,
+          0.05343333383401235,
+          0.05339333415031433,
+          0.053397998213768005,
+          0.05346966783205668
+        ],
+        "calls_per_sample": 96,
+        "warmup_elapsed_ms": 205.18284606933594
+      },
+      {
+        "config": {
+          "block_size": 256,
+          "num_warps": 8
+        },
+        "median_ms": 0.04981375113129616,
+        "p25_ms": 0.049793750047683716,
+        "p75_ms": 0.04983474873006344,
+        "samples_ms": [
+          0.04984024912118912,
+          0.04979424923658371,
+          0.04979325085878372,
+          0.04979199916124344,
+          0.04981375113129616,
+          0.04985475167632103,
+          0.04982924833893776
+        ],
+        "calls_per_sample": 128,
+        "warmup_elapsed_ms": 201.0834197998047
+      },
+      {
+        "config": {
+          "block_size": 512,
+          "num_warps": 8
+        },
+        "median_ms": 0.0508200004696846,
+        "p25_ms": 0.05078600160777569,
+        "p75_ms": 0.05087449960410595,
+        "samples_ms": [
+          0.050863999873399734,
+          0.0508200004696846,
+          0.05089600011706352,
+          0.05075075104832649,
+          0.050803251564502716,
+          0.05076875165104866,
+          0.050884999334812164
+        ],
+        "calls_per_sample": 128,
+        "warmup_elapsed_ms": 205.49078369140625
+      },
+      {
+        "config": {
+          "block_size": 512,
+          "num_warps": 4
+        },
+        "median_ms": 0.05309300124645233,
+        "p25_ms": 0.053027500708897904,
+        "p75_ms": 0.053099999825159706,
+        "samples_ms": [
+          0.05309300124645233,
+          0.05316700041294098,
+          0.05305600166320801,
+          0.05299899975458781,
+          0.053100998202959694,
+          0.052973667780558266,
+          0.05309900144735972
+        ],
+        "calls_per_sample": 96,
+        "warmup_elapsed_ms": 203.8250274658203
+      },
+      {
+        "config": {
+          "block_size": 128,
+          "num_warps": 4
+        },
+        "median_ms": 0.04982399940490723,
+        "p25_ms": 0.049813998863101006,
+        "p75_ms": 0.049837375059723854,
+        "samples_ms": [
+          0.04980799928307533,
+          0.04982399940490723,
+          0.049824248999357224,
+          0.049800001084804535,
+          0.04981999844312668,
+          0.049855999648571014,
+          0.049850501120090485
+        ],
+        "calls_per_sample": 128,
+        "warmup_elapsed_ms": 201.1636199951172
+      },
+      {
+        "config": {
+          "block_size": 128,
+          "num_warps": 8
+        },
+        "median_ms": 0.06049866477648417,
+        "p25_ms": 0.060391666988531746,
+        "p75_ms": 0.06052916496992111,
+        "samples_ms": [
+          0.06052299837271372,
+          0.06049866477648417,
+          0.0606436679760615,
+          0.0605353315671285,
+          0.060420999924341835,
+          0.06036233405272166,
+          0.0602453351020813
+        ],
+        "calls_per_sample": 96,
+        "warmup_elapsed_ms": 206.91990661621094
+      },
+      {
+        "config": {
+          "block_size": 1024,
+          "num_warps": 8
+        },
+        "median_ms": 0.053717335065205894,
+        "p25_ms": 0.05363200108210246,
+        "p75_ms": 0.053743335107962295,
+        "samples_ms": [
+          0.053747668862342834,
+          0.053717335065205894,
+          0.05358933409055074,
+          0.05393133560816447,
+          0.05373900135358175,
+          0.053674668073654175,
+          0.05357566475868225
+        ],
+        "calls_per_sample": 96,
+        "warmup_elapsed_ms": 206.4183349609375
+      }
+    ],
+    "signature": {
+      "gpu": "Tesla T4",
+      "capability": [
+        7,
+        5
+      ],
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "triton": "3.6.0",
+        "liger-kernel": "0.5.10"
+      },
+      "cuda": "13.0",
+      "code": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+      "op": "geglu",
+      "mode": "forward",
+      "timing": "cudagraph",
+      "logits_budget_mib": 64,
+      "inputs": [
+        {
+          "shape": [
+            4,
+            256,
+            1024
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            262144,
+            1024,
+            1
+          ]
+        },
+        {
+          "shape": [
+            4,
+            256,
+            1024
+          ],
+          "dtype": "torch.float32",
+          "stride": [
+            262144,
+            1024,
+            1
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "block_size": 256,
+          "num_warps": 4
+        },
+        {
+          "block_size": 1024,
+          "num_warps": 4
+        },
+        {
+          "block_size": 256,
+          "num_warps": 8
+        },
+        {
+          "block_size": 512,
+          "num_warps": 8
+        },
+        {
+          "block_size": 512,
+          "num_warps": 4
+        },
+        {
+          "block_size": 128,
+          "num_warps": 4
+        },
+        {
+          "block_size": 128,
+          "num_warps": 8
+        },
+        {
+          "block_size": 1024,
+          "num_warps": 8
+        }
+      ]
+    },
+    "search_wall_ms": 2169.163890999698,
+    "cache_key": "c3b8e945925f06d80033499c71f4de652fe06152c3820115f99bd7f6c13bf465",
+    "cache_hit": false,
+    "timing": "cudagraph",
+    "prepare_wall_ms": 2348.1912440001906
+  }
+]

@@ -1,0 +1,127 @@
+op,case,dtype,mode,speedup_vs_fixed,fixed_config,chosen_config,selection_reason,cache_hit,search_wall_ms,prepare_wall_ms
+rmsnorm,"(128, 512)",torch.float32,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,531.5905730003578,664.5535550005661
+rmsnorm,"(128, 512)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,572.3646180003925,702.24697499998
+rmsnorm,"(128, 2048)",torch.float32,forward,1.043654310218658,"{""num_warps"": 4}","{""num_warps"": 8}",lowest_median,False,535.8541799996601,676.5598629999658
+rmsnorm,"(128, 2048)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,593.0733069999405,737.3860090001472
+rmsnorm,"(128, 4096)",torch.float32,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,540.7438639995235,686.9726400000218
+rmsnorm,"(128, 4096)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,620.1382269991882,752.535875999456
+rmsnorm,"(1024, 512)",torch.float32,forward,1.012373479396123,"{""num_warps"": 4}","{""num_warps"": 8}",lowest_median,False,541.1145480002233,677.3849849996623
+rmsnorm,"(1024, 512)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,618.225667999468,749.7885590000806
+rmsnorm,"(1024, 2048)",torch.float32,forward,1.021316190212525,"{""num_warps"": 4}","{""num_warps"": 8}",lowest_median,False,602.3730910001177,742.3408200002086
+rmsnorm,"(1024, 2048)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,791.0918399993534,940.0616979992265
+rmsnorm,"(1024, 4096)",torch.float32,forward,1.0114389088344897,"{""num_warps"": 4}","{""num_warps"": 8}",lowest_median,False,671.1128550005014,807.0332200004486
+rmsnorm,"(1024, 4096)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,1070.18908200007,1210.0483710000844
+rmsnorm,"(128, 512)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,528.3576809997612,664.1656329993566
+rmsnorm,"(128, 512)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,578.6672699996416,710.7915469996442
+rmsnorm,"(128, 2048)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,537.3021639998115,671.2337609997121
+rmsnorm,"(128, 2048)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,587.5042110001232,723.0050050002319
+rmsnorm,"(128, 4096)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,542.2038920005434,678.4802219999619
+rmsnorm,"(128, 4096)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,604.7923409996656,739.0027530000225
+rmsnorm,"(1024, 512)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,526.8476909996025,673.9565329999095
+rmsnorm,"(1024, 512)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,598.7610840002162,743.4623280005326
+rmsnorm,"(1024, 2048)",torch.float16,forward,1.0210105803166567,"{""num_warps"": 4}","{""num_warps"": 8}",lowest_median,False,564.3679719996726,705.2234579996366
+rmsnorm,"(1024, 2048)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,654.176328000176,791.2806100002854
+rmsnorm,"(1024, 4096)",torch.float16,forward,1.029800864694127,"{""num_warps"": 4}","{""num_warps"": 8}",lowest_median,False,590.76981599992,725.7059900002787
+rmsnorm,"(1024, 4096)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,810.9311929993055,960.1881769995089
+swiglu,"(128, 512)",torch.float32,forward,1.0126585790395624,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 512, ""num_warps"": 4}",lowest_median,False,2015.503701999478,2151.1071420000007
+swiglu,"(128, 512)",torch.float32,forward_backward,1.00111827983565,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 8}",lowest_median,False,2146.824442000252,2286.3482430002477
+swiglu,"(128, 2048)",torch.float32,forward,1.1276733097613207,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2059.205925999777,2198.8139770001
+swiglu,"(128, 2048)",torch.float32,forward_backward,1.0779825282680715,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2225.3990079998403,2363.0087459996503
+swiglu,"(128, 4096)",torch.float32,forward,1.0022903644321124,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 128, ""num_warps"": 4}",lowest_median,False,2136.2579440001355,2275.122695999926
+swiglu,"(128, 4096)",torch.float32,forward_backward,1.0209582567531783,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2385.105339000802,2524.1298959999767
+swiglu,"(1024, 512)",torch.float32,forward,0.999827930203858,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 8}",lowest_median,False,2115.3162029995656,2251.4459249996435
+swiglu,"(1024, 512)",torch.float32,forward_backward,1.0206019249951515,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2424.2788170004133,2563.6288519999653
+swiglu,"(1024, 2048)",torch.float32,forward,1.0248772875801426,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 8}",lowest_median,False,2329.395120999834,2471.292553999774
+swiglu,"(1024, 2048)",torch.float32,forward_backward,1.026470388654462,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 8}",lowest_median,False,3351.3431559995297,3492.083510000157
+swiglu,"(1024, 4096)",torch.float32,forward,1.0075611326974168,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 128, ""num_warps"": 4}",lowest_median,False,2580.7244290008384,2723.2533750002403
+swiglu,"(1024, 4096)",torch.float32,forward_backward,1.0243834932680742,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 128, ""num_warps"": 4}",lowest_median,False,4887.8718930000105,5033.377933000338
+swiglu,"(128, 512)",torch.float16,forward,1.009245591138044,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 512, ""num_warps"": 4}",lowest_median,False,2021.4574680003352,2163.155399000061
+swiglu,"(128, 512)",torch.float16,forward_backward,1.0,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 4}",default_fastest,False,2145.803235999665,2298.5603789993547
+swiglu,"(128, 2048)",torch.float16,forward,1.1703479211456482,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2036.243127000489,2179.6407910005655
+swiglu,"(128, 2048)",torch.float16,forward_backward,1.0286948062394043,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 512, ""num_warps"": 4}",lowest_median,False,2194.922571999996,2338.298110999858
+swiglu,"(128, 4096)",torch.float16,forward,1.26703233422263,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2066.1305659996287,2209.6765579999555
+swiglu,"(128, 4096)",torch.float16,forward_backward,1.0864697200106923,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2259.287580999626,2404.6761379995587
+swiglu,"(1024, 512)",torch.float16,forward,1.2856402004869454,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2039.6472550000908,2185.351756000273
+swiglu,"(1024, 512)",torch.float16,forward_backward,1.0826876348981558,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2269.9225310007023,2415.7165850001547
+swiglu,"(1024, 2048)",torch.float16,forward,0.9970602484699949,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 8}",lowest_median,False,2213.5409949996756,2361.757364999903
+swiglu,"(1024, 2048)",torch.float16,forward_backward,1.0,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 4}",default_fastest,False,2647.8084489999674,2794.4104020007217
+swiglu,"(1024, 4096)",torch.float16,forward,1.0011474116333892,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 512, ""num_warps"": 8}",lowest_median,False,2370.249960000365,2519.904857000256
+swiglu,"(1024, 4096)",torch.float16,forward_backward,1.0,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 4}",default_fastest,False,3424.973651000073,3569.9366770004417
+layernorm,"(128, 512)",torch.float32,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,539.1522189993339,690.2824509998027
+layernorm,"(128, 512)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,582.1853030001876,729.9157460001879
+layernorm,"(128, 2048)",torch.float32,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,536.9021429996792,686.8197579997286
+layernorm,"(128, 2048)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,603.0322870001328,751.3325010004337
+layernorm,"(128, 4096)",torch.float32,forward,1.0297980673970475,"{""num_warps"": 4}","{""num_warps"": 8}",lowest_median,False,549.5645900000454,698.1105590002699
+layernorm,"(128, 4096)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,642.1386659994823,804.4033729993316
+layernorm,"(1024, 512)",torch.float32,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,539.8238029993081,690.6980169997041
+layernorm,"(1024, 512)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,651.0619779992339,799.8540529997626
+layernorm,"(1024, 2048)",torch.float32,forward,1.0163558601868392,"{""num_warps"": 4}","{""num_warps"": 8}",lowest_median,False,606.3339180000185,756.3688019999972
+layernorm,"(1024, 2048)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,836.2626680000176,982.9157519998262
+layernorm,"(1024, 4096)",torch.float32,forward,1.0335187901970766,"{""num_warps"": 4}","{""num_warps"": 8}",lowest_median,False,678.1619650000721,841.8694439997125
+layernorm,"(1024, 4096)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,1148.0451820007147,1307.4801110005865
+layernorm,"(128, 512)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,542.9611050003587,700.360826999713
+layernorm,"(128, 512)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,590.0537259994962,742.0923989993753
+layernorm,"(128, 2048)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,540.3721789998599,694.112562000555
+layernorm,"(128, 2048)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,592.2193460000926,742.1218970002883
+layernorm,"(128, 4096)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,542.9261799999949,694.7904340004243
+layernorm,"(128, 4096)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,617.4133539998365,767.6125050002156
+layernorm,"(1024, 512)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,553.9291060003961,702.2660299999188
+layernorm,"(1024, 512)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,617.1422079996773,766.8000419998862
+layernorm,"(1024, 2048)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,572.5000520005779,722.9726590003338
+layernorm,"(1024, 2048)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,715.1350840003943,902.4685090007551
+layernorm,"(1024, 4096)",torch.float16,forward,1.0225825559769346,"{""num_warps"": 4}","{""num_warps"": 8}",lowest_median,False,614.7361209996234,763.2178509993537
+layernorm,"(1024, 4096)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,916.88048099968,1067.8621770002792
+geglu,"(128, 512)",torch.float32,forward,1.0,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 4}",default_fastest,False,2029.032962999736,2209.0238599994336
+geglu,"(128, 512)",torch.float32,forward_backward,1.0,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 4}",overlapping_iqr_keep_default,False,2144.8409810000157,2297.282511999583
+geglu,"(128, 2048)",torch.float32,forward,1.0604311008724012,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 512, ""num_warps"": 4}",lowest_median,False,2068.2705240005816,2223.327354000503
+geglu,"(128, 2048)",torch.float32,forward_backward,1.0552318191707413,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 512, ""num_warps"": 4}",lowest_median,False,2248.519896000289,2401.2103550003303
+geglu,"(128, 4096)",torch.float32,forward,1.0049592183488687,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 128, ""num_warps"": 4}",lowest_median,False,2152.4301350000314,2306.8842089996906
+geglu,"(128, 4096)",torch.float32,forward_backward,1.0109537643453272,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 512, ""num_warps"": 4}",lowest_median,False,2417.485392999879,2575.101051999809
+geglu,"(1024, 512)",torch.float32,forward,1.0063285333474883,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 128, ""num_warps"": 4}",lowest_median,False,2129.3609860003926,2282.31178400074
+geglu,"(1024, 512)",torch.float32,forward_backward,1.0161681896666674,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 512, ""num_warps"": 4}",lowest_median,False,2405.8877530005702,2561.4231310000832
+geglu,"(1024, 2048)",torch.float32,forward,1.0222810106888993,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 128, ""num_warps"": 4}",lowest_median,False,2324.2379919993255,2480.3597619993525
+geglu,"(1024, 2048)",torch.float32,forward_backward,1.0096841175081064,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 128, ""num_warps"": 4}",lowest_median,False,3354.6394800005146,3549.0158029997474
+geglu,"(1024, 4096)",torch.float32,forward,1.010343901450661,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 128, ""num_warps"": 4}",lowest_median,False,2580.0737939998726,2738.05280400029
+geglu,"(1024, 4096)",torch.float32,forward_backward,1.0067050098100725,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 128, ""num_warps"": 4}",lowest_median,False,4882.023582999864,5038.166119999914
+geglu,"(128, 512)",torch.float16,forward,1.0,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 4}",default_fastest,False,2029.5219310000903,2193.100838000646
+geglu,"(128, 512)",torch.float16,forward_backward,1.0,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 4}",default_fastest,False,2151.0943720004434,2308.0205550004393
+geglu,"(128, 2048)",torch.float16,forward,1.071225685162233,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 512, ""num_warps"": 4}",lowest_median,False,2050.9794130002774,2212.374845999875
+geglu,"(128, 2048)",torch.float16,forward_backward,1.0237835403219449,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 8}",lowest_median,False,2223.719112999788,2384.0639830004875
+geglu,"(128, 4096)",torch.float16,forward,1.1249305342557652,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2087.3128740004177,2248.9635570000246
+geglu,"(128, 4096)",torch.float16,forward_backward,1.084188886608703,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2337.8612979995523,2520.5993469999157
+geglu,"(1024, 512)",torch.float16,forward,1.117143340164063,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2048.516180999286,2218.903631000103
+geglu,"(1024, 512)",torch.float16,forward_backward,1.0701506900995148,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 1024, ""num_warps"": 4}",lowest_median,False,2325.076789999912,2491.4650970004004
+geglu,"(1024, 2048)",torch.float16,forward,1.0717137529832033,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 512, ""num_warps"": 4}",lowest_median,False,2237.2523970007023,2400.3111880001597
+geglu,"(1024, 2048)",torch.float16,forward_backward,1.0,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 4}",default_fastest,False,2665.4977849993884,2825.752036999802
+geglu,"(1024, 4096)",torch.float16,forward,1.103829828073444,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 512, ""num_warps"": 4}",lowest_median,False,2425.3614299996116,2586.363164999966
+geglu,"(1024, 4096)",torch.float16,forward_backward,1.0,"{""block_size"": 256, ""num_warps"": 4}","{""block_size"": 256, ""num_warps"": 4}",default_fastest,False,3471.04797800057,3635.82101800057
+rope,"(2, 128, 8, 2, 64)",torch.float32,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,545.1822179993542,708.3047159994749
+rope,"(2, 128, 8, 2, 64)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,591.1855880003714,772.0826109998598
+rope,"(2, 128, 8, 2, 128)",torch.float32,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,550.5653410000377,716.9442399999753
+rope,"(2, 128, 8, 2, 128)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,615.4148420000638,776.8383039992841
+rope,"(2, 512, 8, 2, 64)",torch.float32,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,557.106324000415,718.7570920004873
+rope,"(2, 512, 8, 2, 64)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,659.0170230001604,822.7629259999958
+rope,"(2, 512, 8, 2, 128)",torch.float32,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,568.9658960000088,734.3420830002287
+rope,"(2, 512, 8, 2, 128)",torch.float32,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,678.7229999990814,842.3777819989482
+rope,"(2, 128, 8, 2, 64)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,540.6976740014215,707.0891359999223
+rope,"(2, 128, 8, 2, 64)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,581.6631390007387,744.9339989998407
+rope,"(2, 128, 8, 2, 128)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,534.3413909995434,699.5644679991528
+rope,"(2, 128, 8, 2, 128)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,585.2717339985247,751.785487998859
+rope,"(2, 512, 8, 2, 64)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,557.6805420005257,720.2759770007106
+rope,"(2, 512, 8, 2, 64)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,627.3219429986057,791.5940349994344
+rope,"(2, 512, 8, 2, 128)",torch.float16,forward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,560.9203560015885,727.2745050013327
+rope,"(2, 512, 8, 2, 128)",torch.float16,forward_backward,1.0,"{""num_warps"": 4}","{""num_warps"": 4}",default_fastest,False,645.0479129998712,814.4322349999129
+cross_entropy,"(256, 40960)",torch.float32,forward_backward,1.0132143050296427,"{""block_size"": 4096, ""num_warps"": 4, ""inplace"": true}","{""block_size"": 1024, ""num_warps"": 8, ""inplace"": true}",lowest_median,False,356.6558670008817,522.6655620008387
+cross_entropy,"(256, 81920)",torch.float32,forward_backward,1.013166065826609,"{""block_size"": 4096, ""num_warps"": 4, ""inplace"": true}","{""block_size"": 1024, ""num_warps"": 8, ""inplace"": true}",lowest_median,False,668.1896539994341,832.313377999526
+cross_entropy,"(256, 122880)",torch.float32,forward_backward,1.0103534065589161,"{""block_size"": 4096, ""num_warps"": 4, ""inplace"": true}","{""block_size"": 1024, ""num_warps"": 8, ""inplace"": true}",lowest_median,False,973.002111999449,1143.6780719996023
+cross_entropy,"(256, 163840)",torch.float32,forward_backward,1.0123329357361706,"{""block_size"": 4096, ""num_warps"": 4, ""inplace"": true}","{""block_size"": 1024, ""num_warps"": 8, ""inplace"": true}",lowest_median,False,1286.1212540010456,1453.9237820008566
+cross_entropy,"(256, 40960)",torch.float16,forward_backward,1.007799028858259,"{""block_size"": 4096, ""num_warps"": 4, ""inplace"": true}","{""block_size"": 2048, ""num_warps"": 4, ""inplace"": true}",lowest_median,False,250.00711599932401,419.2968449988257
+cross_entropy,"(256, 81920)",torch.float16,forward_backward,1.0199867087435788,"{""block_size"": 4096, ""num_warps"": 4, ""inplace"": true}","{""block_size"": 1024, ""num_warps"": 4, ""inplace"": true}",lowest_median,False,448.0303870004718,617.0700290003879
+cross_entropy,"(256, 122880)",torch.float16,forward_backward,0.9970288558255938,"{""block_size"": 4096, ""num_warps"": 4, ""inplace"": true}","{""block_size"": 4096, ""num_warps"": 8, ""inplace"": true}",lowest_median,False,652.6230780000333,828.0293440002424
+cross_entropy,"(256, 163840)",torch.float16,forward_backward,1.0,"{""block_size"": 4096, ""num_warps"": 4, ""inplace"": true}","{""block_size"": 4096, ""num_warps"": 4, ""inplace"": true}",default_fastest,False,857.3432910015981,1032.3622949999844
+linear_ce,"(512, 256, 8192)",torch.float32,forward_backward,3.7523581442337344,"{""chunk_size"": 16, ""block_size"": 4096, ""num_warps"": 4}","{""chunk_size"": 512, ""block_size"": 4096, ""num_warps"": 4}",lowest_median,False,1465.689986000143,1637.2929660010413
+linear_ce,"(512, 256, 32768)",torch.float32,forward_backward,10.901157928215518,"{""chunk_size"": 4, ""block_size"": 4096, ""num_warps"": 4}","{""chunk_size"": 512, ""block_size"": 4096, ""num_warps"": 4}",lowest_median,False,12126.226705999215,12303.091060999577
+linear_ce,"(512, 256, 65536)",torch.float32,forward_backward,16.721367223263726,"{""chunk_size"": 2, ""block_size"": 4096, ""num_warps"": 4}","{""chunk_size"": 256, ""block_size"": 4096, ""num_warps"": 8}",lowest_median,False,33889.35035900067,34067.42846100133
+linear_ce,"(512, 256, 8192)",torch.float16,forward_backward,9.733691783042316,"{""chunk_size"": 16, ""block_size"": 4096, ""num_warps"": 4}","{""chunk_size"": 512, ""block_size"": 4096, ""num_warps"": 4}",lowest_median,False,1946.2216300016735,2127.6463920003152
+linear_ce,"(512, 256, 32768)",torch.float16,forward_backward,14.668290729493425,"{""chunk_size"": 4, ""block_size"": 4096, ""num_warps"": 4}","{""chunk_size"": 512, ""block_size"": 4096, ""num_warps"": 8}",lowest_median,False,7793.6198669995065,7973.989305999567
+linear_ce,"(512, 256, 65536)",torch.float16,forward_backward,28.484402226346106,"{""chunk_size"": 2, ""block_size"": 4096, ""num_warps"": 4}","{""chunk_size"": 512, ""block_size"": 4096, ""num_warps"": 4}",lowest_median,False,24594.372644998657,24773.645018000025

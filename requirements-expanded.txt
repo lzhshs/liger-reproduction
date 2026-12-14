@@ -1,0 +1,7 @@
+# Keep the existing CUDA PyTorch/Triton pair in the Colab GPU runtime.
+liger-kernel==0.5.10
+# The notebook also applies the installed Transformers tokenizers constraint.
+tokenizers>=0.22.0
+matplotlib>=3.8,<4
+packaging>=23
+numpy>=1.24

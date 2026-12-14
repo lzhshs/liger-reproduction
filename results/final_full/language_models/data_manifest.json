@@ -1,0 +1,12 @@
+{
+  "source": "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
+  "text_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "tokenizer_sha256": "14932b0b5a9fa2d814da3b1d2944ac315b0e5345e453cec5ae2c7baf98c957be",
+  "tokenizers_version": "0.23.3",
+  "vocab_size": 8192,
+  "train_tokens": 283970,
+  "valid_tokens": 35005,
+  "split": "first 90% of characters for training; tokenizer trained only on that split",
+  "task": "next-token language modeling",
+  "pretrained_weights": false
+}

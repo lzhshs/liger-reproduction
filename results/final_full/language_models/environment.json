@@ -1,0 +1,71 @@
+{
+  "utc_time": "2026-12-13T02:10:53.698690+00:00",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "triton": "3.6.0",
+    "liger-kernel": "0.5.10"
+  },
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "capability": [
+    7,
+    5
+  ],
+  "memory_bytes": 15636037632,
+  "seed": 42,
+  "rmsnorm_semantics": "FP32 arithmetic, eps=1e-6, offset=0, Liger gemma casting",
+  "training_timing": "forward + backward + fresh input clones for every provider",
+  "memory_metric": "peak allocated bytes minus live bytes before one invocation, after warmup",
+  "expanded_source_sha256": "ba52d812f5e286f891e4f728ce99abd9b2f3bbd3c198f80b8eb950e8695a15c8",
+  "status": "passed",
+  "suite": "full",
+  "dataset": {
+    "source": "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
+    "text_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+    "tokenizer_sha256": "14932b0b5a9fa2d814da3b1d2944ac315b0e5345e453cec5ae2c7baf98c957be",
+    "tokenizers_version": "0.23.3",
+    "vocab_size": 8192,
+    "train_tokens": 283970,
+    "valid_tokens": 35005,
+    "split": "first 90% of characters for training; tokenizer trained only on that split",
+    "task": "next-token language modeling",
+    "pretrained_weights": false
+  },
+  "precision": "float32",
+  "autotune": true,
+  "scope": "real-text small decoder LM trained from random initialization",
+  "timing": "synchronized wall time includes forward, backward and AdamW; data already on GPU",
+  "attention": "PyTorch math SDPA shared by all implementations",
+  "profiles": [
+    {
+      "name": "rms_swiglu",
+      "vocab_size": 8192,
+      "width": 384,
+      "intermediate": 1024,
+      "layers": 6,
+      "heads": 6,
+      "kv_heads": 3,
+      "norm": "rmsnorm",
+      "activation": "swiglu",
+      "batch": 4,
+      "sequence": 256,
+      "steps": 60
+    },
+    {
+      "name": "ln_geglu",
+      "vocab_size": 8192,
+      "width": 384,
+      "intermediate": 1024,
+      "layers": 6,
+      "heads": 6,
+      "kv_heads": 3,
+      "norm": "layernorm",
+      "activation": "geglu",
+      "batch": 4,
+      "sequence": 256,
+      "steps": 60
+    }
+  ]
+}
